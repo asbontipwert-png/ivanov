@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-body: #18181b;
+    --bg-block: #27272a;
+    --bg-hover: #3f3f46;
+    --red-main: #dc2626;
+    --red-dark: #b91c1c;
+    --text-white: #ffffff;
+    --text-gray: #a1a1aa;
+    --line-color: #3f3f46;
+    --c-blue: #1d4ed8;
+    --c-brown: #92400e;
+    --c-green: #15803d;
+    --c-purple: #6d28d9;
+    --c-orange: #c2410c;
+    --c-red: #991b1b;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-white);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Шапка сайта */
+.top-header {
+    background-color: var(--bg-block);
+    border-bottom: 2px solid var(--line-color);
+    padding: 18px 0;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-logo {
+    color: var(--text-white);
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.site-logo:hover {
+    color: var(--red-main);
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: var(--text-gray);
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--text-white);
+}
+
+/* Контент */
+.content {
+    flex: 1;
+}
+
+/* Баннер */
+.hero-block {
+    background-color: var(--bg-block);
+    padding: 50px 0;
+    border-bottom: 1px solid var(--line-color);
+}
+
+.hero-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.hero-block h1 {
+    font-size: 32px;
+}
+
+.hero-block p {
+    font-size: 17px;
+    color: var(--text-gray);
+}
+
+.hero-btns {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn-red {
+    background-color: var(--red-main);
+    color: var(--text-white);
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-red:hover {
+    background-color: var(--red-dark);
+}
+
+.btn-dark {
+    background-color: var(--bg-body);
+    color: var(--text-white);
+    padding: 12px 22px;
+    text-decoration: none;
+    border: 1px solid var(--line-color);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-dark:hover {
+    background-color: var(--bg-hover);
+}
+
+/* Секции */
+.block {
+    padding: 40px 0;
+}
+
+.block h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Карточки фильмов */
+.film-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.film-card {
+    background-color: var(--bg-block);
+    border: 1px solid var(--line-color);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.film-card:hover {
+    border-color: var(--red-main);
+}
+
+.poster {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.box-blue { background-color: var(--c-blue); }
+.box-brown { background-color: var(--c-brown); }
+.box-green { background-color: var(--c-green); }
+.box-purple { background-color: var(--c-purple); }
+.box-orange { background-color: var(--c-orange); }
+.box-red { background-color: var(--c-red); }
+
+.film-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.film-info h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.film-info p {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-bottom: 5px;
+}
+
+.film-bottom {
+    margin-top: auto;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.age {
+    background-color: var(--bg-body);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.score {
+    color: var(--red-main);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Таблица */
+.table-seansy {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--bg-block);
+}
+
+.table-seansy th,
+.table-seansy td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid var(--line-color);
+}
+
+.table-seansy th {
+    background-color: var(--bg-hover);
+}
+
+.table-seansy tbody tr {
+    transition: 0.2s;
+}
+
+.table-seansy tbody tr:hover {
+    background-color: var(--bg-hover);
+}
+
+/* Подвал */
+.bottom-footer {
+    background-color: var(--bg-block);
+    border-top: 1px solid var(--line-color);
+    padding: 20px 0;
+    color: var(--text-gray);
+    font-size: 14px;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+}
